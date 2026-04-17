@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ledger Dispatch | Why Certain IRS Refunds Haven’t Arrived Yet</title>
+  <style>
+    :root{--bg:#f5f7fb;--card:#fff;--text:#18212b;--muted:#5f6b7a;--line:#d9e0e7;--accent:#0b57d0}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .topbar{background:#0f1720;color:#fff;font-size:13px;padding:10px 16px;border-bottom:1px solid rgba(255,255,255,.08);position:sticky;top:0;z-index:30}
+    .wrap,main{max-width:1180px;margin:0 auto}
+    .ticker{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.ticker a{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:8px 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    header{background:#fff;border-bottom:1px solid var(--line);position:static} header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 16px}
+    .logo{font-weight:800;letter-spacing:.2px;font-size:28px}.logo span{color:var(--accent)} nav{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+    .utility{display:flex;gap:10px;color:var(--muted);font-size:14px}.icon{width:32px;height:32px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;background:var(--card)}
+    .progress-wrap{height:4px;background:#dde5ef}.progress-bar{height:100%;width:0;background:var(--accent);transition:width .1s linear}
+    main{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:28px;padding:24px 16px 36px}.content,.sidebar>*{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+    .article-shell{padding:24px}.eyebrow{color:var(--accent);font-size:12px;letter-spacing:.12em;font-weight:700;text-transform:uppercase;margin-bottom:10px} h1{font-size:40px;line-height:1.12;margin:0 0 14px}
+    .meta{display:flex;flex-wrap:wrap;gap:12px 18px;color:var(--muted);font-size:14px;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:20px}
+    .img{width:100%;border-radius:14px;display:block;object-fit:cover;background:#eef4fb}
+    .hero{aspect-ratio:1536/1024}.inline-480{aspect-ratio:480/320}.ad-300x300{aspect-ratio:1/1}.ad-300x450{aspect-ratio:300/450}.ad-600x400{aspect-ratio:600/400}
+    .article-body p{margin:0 0 18px;font-size:18px}.module{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)} .module h2,.side-block h2{margin:0 0 16px;font-size:22px;line-height:1.2}
+    .tile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tile{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}.copy{padding:12px 14px 16px}.kicker{color:var(--muted);font-size:12px;margin-bottom:8px}.tile h3,.sponsored-item h3{margin:0;font-size:17px;line-height:1.3}
+    .ad-break{margin:28px 0}.ad-label,.sponsored-label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+    .timeline{display:grid;gap:14px}.timeline-item{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fbfcfe}.timeline-time{font-size:12px;color:var(--accent);font-weight:700;margin-bottom:6px;text-transform:uppercase}
+    .sidebar{display:grid;gap:18px;align-self:start;position:static}.side-block{padding:18px}.sponsored-list{display:grid;gap:14px}.sponsored-item{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;border-top:1px solid var(--line);padding-top:14px}.sponsored-item:first-child{border-top:none;padding-top:0}
+    .thumb .img{min-height:auto;aspect-ratio:480/320;font-size:12px;padding:0}.sponsored-item p{margin:6px 0 0;color:var(--muted);font-size:14px}
+    footer{background:#0f1720;color:#c7d0db;margin-top:20px}.footer-wrap{max-width:1180px;margin:0 auto;padding:26px 16px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}.footer-brand{font-weight:800;color:#fff}.footer-links{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+    @media (max-width:980px){main{grid-template-columns:1fr}.sidebar{order:2}.content{order:1}.tile-grid{grid-template-columns:1fr 1fr}.ticker{grid-template-columns:1fr 1fr}}
+    @media (max-width:640px){h1{font-size:30px}.article-body p{font-size:17px}.tile-grid,.ticker{grid-template-columns:1fr}header .wrap{flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap">
+      <div class="ticker">
+        <a href="https://adf00cgz1gyiurhkln1kimz94b.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored">The Hidden Government Money Most Americans Never Claim</a>
+        <a href="https://2d3c9bnctinuj093y7l5tsfx0s.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored">Struggling With Trading? This Tool Does the Analysis for You</a>
+        <a href="https://114e4jb5-fxuuxi81cqjuhxwnr.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored">The Wellness Patch Designed for Busy People Who Hate Dieting</a>
+        <a href="https://b4fc0alzqdkro0h3vxl71mzdbi.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored">This Simple Audio Routine Is Getting Attention for Brain Performance</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="wrap">
+      <div class="logo">Ledger<span>Dispatch</span></div>
+      <nav>
+        <a href="#">U.S.</a>
+        <a href="#">Business</a>
+        <a href="#">Politics</a>
+        <a href="#">Money</a>
+        <a href="#">Tech</a>
+      </nav>
+      <div class="utility">
+        <div class="icon">⌕</div>
+        <div class="icon">☰</div>
+      </div>
+    </div>
+    <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+  </header>
+
+  <main>
+    <section class="content">
+      <div class="article-shell">
+        <div class="eyebrow">Tax Filing Season</div>
+        <h1>Why Certain IRS Refunds Haven’t Arrived Yet</h1>
+        <div class="meta">
+          <span>By Ledger Dispatch Staff</span>
+          <span id="publishDate"></span>
+          <span>Updated <span id="updatedTime"></span></span>
+          <span>7 min read</span>
+        </div>
+
+        <img class="img hero" src="assets/__IMG_HERO_1536x1024__.png" alt="Tax refund paperwork on a desk with calculator and forms" />
+        <div class="article-body">
+          <p>Some taxpayers are still waiting for their federal refunds this filing season, as processing delays at the Internal Revenue Service continue to affect a portion of returns. While most refunds are issued within the agency’s typical 21-day window, officials say a combination of verification requirements and administrative backlogs has slowed payments in certain cases.</p>
+          <p>According to the Internal Revenue Service, the most common reason for a delayed refund is the need for additional review. Returns that include claims such as the Earned Income Tax Credit or Additional Child Tax Credit are subject to mandatory holding periods under federal law. In addition, filings that contain discrepancies, missing information, or suspected errors may be flagged for manual processing, which takes longer than automated reviews.</p>
+          <div class="ad-break">
+            <div class="ad-label">Reader Resource</div>
+            <a href="https://adf00cgz1gyiurhkln1kimz94b.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><img class="img ad-600x400" src="assets/__AD_INARTICLE_1_600x400__.png" alt="Sponsored offer display" /></a>
+          </div>
+          <p>The agency advises filers to use the “Where’s My Refund?” tool for the most current information, but even that status can remain unchanged for several days while returns move through internal review. Paper-filed returns and those involving amended information continue to face the longest timelines, particularly during peak filing months when staffing remains stretched.</p>
+          <p>Tax professionals say many delays also stem from mismatched income records, incorrect direct-deposit details, or identity verification concerns. In some cases, taxpayers may receive notices requesting clarification before the IRS can release a payment. Responding quickly to any official correspondence can help prevent additional weeks of delay.</p>
+
+          <section class="module">
+            <h2>What to Know While You Wait</h2>
+            <div class="tile-grid">
+              <a class="tile" href="https://adf00cgz1gyiurhkln1kimz94b.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><img class="img inline-480" src="assets/__IMG_RECOMMENDED_1_480x320__.png" alt="Programs and benefits article thumbnail" /><div class="copy"><div class="kicker">Explainer • 3 min read</div><h3>Many overlook these little-known programs that could ease monthly expenses</h3></div></a>
+              <a class="tile" href="https://2d3c9bnctinuj093y7l5tsfx0s.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><img class="img inline-480" src="assets/__IMG_RECOMMENDED_2_480x320__.png" alt="Trading tools article thumbnail" /><div class="copy"><div class="kicker">Guide • 4 min read</div><h3>What many traders miss when relying only on basic chart patterns</h3></div></a>
+              <a class="tile" href="https://eb296lnbujuhhtk6-fplcp4qce.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><img class="img inline-480" src="assets/__IMG_CONTEXT_3_480x320__.png" alt="Home energy article thumbnail" /><div class="copy"><div class="kicker">Checklist • 2 min read</div><h3>What many homeowners overlook when exploring alternative energy options today</h3></div></a>
+            </div>
+          </section>
+          <p>For most filers, the delay does not indicate a problem with their refund amount but rather a need for further review. The IRS continues to process returns daily, and many refunds are released once verification steps are complete. Taxpayers are generally encouraged to avoid filing duplicate returns or repeatedly contacting the agency unless the published processing window has passed.</p>
+          <div class="ad-break">
+            <div class="ad-label">Sponsored Update</div>
+            <a href="https://2d3c9bnctinuj093y7l5tsfx0s.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><img class="img ad-600x400" src="assets/__AD_INARTICLE_2_600x400__.png" alt="Sponsored offer display" /></a>
+          </div>
+          <p>As the filing season moves forward, the pace of refunds may improve, but returns requiring manual checks will likely continue to take longer than average. Experts recommend ensuring all tax forms are complete, monitoring IRS notices, and allowing additional processing time before assuming a payment has been lost.</p>
+
+          <section class="module">
+            <h2>Refund Delay Timeline</h2>
+            <div class="timeline">
+              <a class="timeline-item" href="https://adf00cgz1gyiurhkln1kimz94b.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><div class="timeline-time">Today • Morning check</div><div>See which overlooked benefits you may qualify for today.</div></a>
+              <a class="timeline-item" href="https://2d3c9bnctinuj093y7l5tsfx0s.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><div class="timeline-time">This week • Verification notices</div><div>Compare trading signals used to spot early market shifts.</div></a>
+              <a class="timeline-item" href="https://eb296lnbujuhhtk6-fplcp4qce.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><div class="timeline-time">Coming days • Payment timing</div><div>See how some households are adjusting to rising energy costs.</div></a>
+            </div>
+          </section>
+
+          <section class="module">
+            <h2>Recommended for Readers</h2>
+            <div class="tile-grid">
+            <a class="tile" href="https://adf00cgz1gyiurhkln1kimz94b.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><img class="img inline-480" src="assets/__IMG_RECOMMENDED_1_480x320__.png" alt="Financial help options article thumbnail" /><div class="copy"><div class="kicker">Money • 4 min read</div><h3>What people often miss when searching for financial help options</h3></div></a>
+            <a class="tile" href="https://2d3c9bnctinuj093y7l5tsfx0s.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><img class="img inline-480" src="assets/__IMG_RECOMMENDED_2_480x320__.png" alt="Market signals article thumbnail" /><div class="copy"><div class="kicker">Tools • 5 min read</div><h3>Signals that aim to simplify complex market trends for everyday traders</h3></div></a>
+            <a class="tile" href="https://eb296lnbujuhhtk6-fplcp4qce.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><img class="img inline-480" src="assets/__IMG_RECOMMENDED_3_480x320__.png" alt="Power cost planning article thumbnail" /><div class="copy"><div class="kicker">Planning • 3 min read</div><h3>Why some are reconsidering traditional power as costs continue to climb</h3></div></a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <aside class="sidebar">
+      <section class="side-block">
+        <h2>Sponsored</h2>
+        <div class="sponsored-label">Partner Content</div>
+        <div class="sponsored-list">
+          <a class="sponsored-item" href="https://adf00cgz1gyiurhkln1kimz94b.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><div class="thumb"><img class="img" src="assets/__IMG_RECOMMENDED_1_480x320__.png" alt="Government programs sponsored thumbnail" /></div><div><h3>Government programs most people never realize they qualify for</h3><p>Sponsored • Learn more</p></div></a>
+          <a class="sponsored-item" href="https://2d3c9bnctinuj093y7l5tsfx0s.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><div class="thumb"><img class="img" src="assets/__IMG_RECOMMENDED_2_480x320__.png" alt="Trading signals sponsored thumbnail" /></div><div><h3>The signals some traders quietly follow before major moves</h3><p>Sponsored • Compare options</p></div></a>
+          <a class="sponsored-item" href="https://eb296lnbujuhhtk6-fplcp4qce.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><div class="thumb"><img class="img" src="assets/__IMG_CONTEXT_3_480x320__.png" alt="Home energy sponsored thumbnail" /></div><div><h3>The home energy shift many aren’t paying attention to</h3><p>Sponsored • See details</p></div></a>
+        </div>
+      </section>
+      <section class="side-block"><h2>Featured Placement</h2><a href="https://b4fc0alzqdkro0h3vxl71mzdbi.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><img class="img ad-300x300" src="assets/__AD_SIDEBAR_1_300x300__.png" alt="Featured sponsored placement" /></a></section>
+      <section class="side-block"><h2>Reader Offers</h2><a href="https://eb296lnbujuhhtk6-fplcp4qce.hop.clickbank.net/?&traffic_source=google&traffic_type=paid&campaign=IRS" target="_blank" rel="nofollow noopener sponsored"><img class="img ad-300x450" src="assets/__AD_SIDEBAR_2_300x450__.png" alt="Reader offers sponsored placement" /></a></section>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <div class="footer-brand">LedgerDispatch</div>
+      <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+      <div class="copyright">© <span id="copyrightYear"></span> LedgerDispatch Media. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const now=new Date();
+      const publish=new Date(now.getTime()-1000*60*60*26);
+      const fmtDate=new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',year:'numeric'});
+      const fmtTime=new Intl.DateTimeFormat('en-US',{hour:'numeric',minute:'2-digit'});
+      const pd=document.getElementById('publishDate');
+      const ut=document.getElementById('updatedTime');
+      const cy=document.getElementById('copyrightYear');
+      if(pd) pd.textContent=fmtDate.format(publish);
+      if(ut) ut.textContent=fmtTime.format(now);
+      if(cy) cy.textContent=now.getFullYear();
+
+      const bar=document.getElementById('progressBar');
+      function updateProgress(){
+        const scrollTop=window.scrollY||document.documentElement.scrollTop;
+        const docHeight=document.documentElement.scrollHeight-window.innerHeight;
+        const pct=docHeight>0?(scrollTop/docHeight)*100:0;
+        if(bar) bar.style.width=Math.max(0,Math.min(100,pct))+'%';
+      }
+      updateProgress();
+      window.addEventListener('scroll',updateProgress,{passive:true});
+      window.addEventListener('resize',updateProgress);
+    })();
+  </script>
+</body>
+</html>
